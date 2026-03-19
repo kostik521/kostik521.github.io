@@ -1,0 +1,22 @@
+body {
+    background-color: antiquewhite;
+    text-align: center;
+}
+.content {
+    display: flex;
+    align-items: center;       
+    justify-content: space-between;   
+    gap: 20px;                 
+}
+.left, .right {
+    width: 500px;
+    height: 600px;                    
+}
+.center-text {
+    max-width: 600px;         
+    text-align: center;       
+}
+p {
+    font-size: 26px;
+    line-height: 1.5;
+}
